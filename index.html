@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gabriela Rueb | Consultoria de Imagem Feminina</title>
+
+<link rel="icon" type="image/png" href="favicon.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--roxo:#2b024a;
+--roxo-claro:#4a0a78;
+--luxo:#f5f2f8;
+}
+
+*{box-sizing:border-box;}
+
+body{
+margin:0;
+font-family:'Libre Baskerville', serif;
+background:var(--luxo);
+color:#333;
+overflow-x:hidden;
+}
+
+/* ===== HEADER PARALLAX CINEMÁTICO ===== */
+
+header{
+position:relative;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+overflow:hidden;
+}
+
+.parallax-bg{
+position:absolute;
+inset:0;
+background:
+linear-gradient(rgba(43,2,74,.65), rgba(43,2,74,.65)),
+url('gabriela.jpg') center/cover no-repeat;
+transform:scale(1.1);
+z-index:-1;
+}
+
+.hero{max-width:860px;}
+
+.logo{
+width:340px;
+max-width:90%;
+margin-bottom:40px;
+animation:fadeUp 1.2s ease forwards;
+}
+
+.hero h1{
+font-family:'Playfair Display', serif;
+margin-bottom:25px;
+animation:fadeUp 1.6s ease forwards;
+}
+
+.hero p{
+font-size:17px;
+line-height:1.8;
+margin-bottom:45px;
+animation:fadeUp 2s ease forwards;
+}
+
+.btn{
+display:inline-block;
+background:var(--roxo-claro);
+color:white;
+padding:18px 38px;
+border-radius:14px;
+text-decoration:none;
+font-weight:700;
+transition:.4s;
+animation:fadeUp 2.4s ease forwards;
+}
+
+.btn:hover{transform:scale(1.08);}
+
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* ===== SEÇÕES ===== */
+
+section{
+max-width:1200px;
+margin:auto;
+padding:120px 20px;
+}
+
+h2{
+font-family:'Playfair Display', serif;
+letter-spacing:3px;
+color:var(--roxo);
+text-align:center;
+margin-bottom:80px;
+}
+
+/* SOBRE */
+
+.sobre{
+display:flex;
+gap:70px;
+align-items:center;
+}
+
+.sobre img{
+width:360px;
+border-radius:20px;
+box-shadow:0 25px 55px rgba(0,0,0,.2);
+}
+
+.sobre-texto{
+background:white;
+padding:60px;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+line-height:2;
+}
+
+/* RESULTADOS */
+
+.resultados{
+background:white;
+padding:90px 40px;
+border-radius:26px;
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.resultados p{
+text-align:center;
+max-width:720px;
+margin:0 auto 70px;
+}
+
+.grid-4{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:35px;
+}
+
+.foto-editorial{
+position:relative;
+background:#fafafa;
+padding:18px;
+border-radius:20px;
+box-shadow:0 12px 28px rgba(0,0,0,.15);
+}
+
+.foto-editorial img{
+width:100%;
+border-radius:16px;
+}
+
+.selo{
+position:absolute;
+top:12px;
+left:12px;
+background:rgba(43,2,74,.9);
+color:white;
+font-size:11px;
+padding:6px 10px;
+border-radius:20px;
+font-family:'Playfair Display', serif;
+}
+
+/* CTA */
+
+.cta{
+background:var(--roxo);
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.cta h2{color:white;}
+
+footer{
+background:#1f0135;
+color:white;
+text-align:center;
+padding:35px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+.grid-4{grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:700px){
+.sobre{flex-direction:column;text-align:center;}
+.sobre img{width:100%;max-width:340px;}
+.logo{width:260px;}
+.grid-4{grid-template-columns:1fr;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="parallax-bg" id="parallax"></div>
+
+<div class="hero">
+
+<img src="logo.png" class="logo">
+
+<h1>Sua imagem fala antes mesmo de você dizer uma palavra</h1>
+
+<p>
+Aprenda a comunicar quem você é com autenticidade, elegância e estratégia.
+A sua imagem pode e deve trabalhar a seu favor.
+</p>
+
+<a class="btn" href="https://wa.me/5521998157540">
+Quero transformar minha imagem
+</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2>Sobre</h2>
+
+<div class="sobre">
+
+<img src="gabriela.jpg">
+
+<div class="sobre-texto">
+<p>
+Sou <strong>Gabriela Rueb</strong>, consultora de imagem especializada em visagismo e coloração pessoal.
+</p>
+
+<p>
+Transformar minha própria imagem mudou minha autoestima e hoje ajudo mulheres nesse processo.
+</p>
+
+<p style="font-weight:bold;color:#4a0a78;">
+Seja você o seu maior compromisso.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Transformações Reais</h2>
+
+<div class="resultados">
+
+<p>
+Resultados de mulheres que passaram pela coloração pessoal e estratégia de imagem.
+</p>
+
+<div class="grid-4">
+
+<div class="foto-editorial">
+<span class="selo">RESULTADO REAL</span>
+<img src="resultado1.jpg">
+</div>
+
+<div class="foto-editorial">
+<span class="selo">RESULTADO REAL</span>
+<img src="resultado2.jpg">
+</div>
+
+<div class="foto-editorial">
+<span class="selo">RESULTADO REAL</span>
+<img src="resultado3.jpg">
+</div>
+
+<div class="foto-editorial">
+<span class="selo">RESULTADO REAL</span>
+<img src="resultado4.jpg">
+</div>
+
+</div>
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Pronta para viver sua transformação?</h2>
+
+<p>Sua imagem pode refletir exatamente quem você é hoje.</p>
+
+<br>
+
+<a class="btn" href="https://wa.me/5521998157540">
+Agendar consultoria
+</a>
+
+</section>
+
+<footer>
+Gabriela Rueb © 2026 — Consultoria de Imagem
+</footer>
+
+<!-- ===== SCRIPT PARALLAX ===== -->
+
+<script>
+window.addEventListener("scroll", function(){
+const parallax=document.getElementById("parallax");
+let offset=window.scrollY;
+parallax.style.transform="translateY("+offset*0.4+"px) scale(1.1)";
+});
+</script>
+
+</body>
+</html>
